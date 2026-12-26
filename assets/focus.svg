@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+  <style>
+    .h{font:700 17px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#e6edf3}
+    .s{font:400 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#8b949e}
+    .k{font:600 11px 'JetBrains Mono',Consolas,'Courier New',monospace;letter-spacing:1.5px}
+    .card{animation:up .6s ease-out both}
+    @keyframes up{from{opacity:0}to{opacity:1}}
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <g class="card" style="animation-delay:.1s">
+    <rect x="1" y="1" width="214" height="186" rx="14" fill="url(#g)" stroke="#30363d"/><rect x="1" y="1" width="214" height="4" rx="2" fill="#8f9bff"/>
+    <text x="22" y="38" class="k" fill="#8f9bff">01 / OFFENSE</text>
+    <text x="22" y="88" font-size="30">🛡️</text>
+    <text x="22" y="126" class="h">Penetration Testing</text>
+    <text x="22" y="150" class="s">Web, network and system</text><text x="22" y="168" class="s">targets, end to end</text>
+  </g>
+  <g class="card" style="animation-delay:.25s" transform="translate(228 0)">
+    <rect x="1" y="1" width="214" height="186" rx="14" fill="url(#g)" stroke="#30363d"/><rect x="1" y="1" width="214" height="4" rx="2" fill="#38c08e"/>
+    <text x="22" y="38" class="k" fill="#38c08e">02 / ASSESS</text>
+    <text x="22" y="88" font-size="30">🔎</text>
+    <text x="22" y="126" class="h">VAPT</text>
+    <text x="22" y="150" class="s">Find, exploit, report</text><text x="22" y="168" class="s">and help fix</text>
+  </g>
+  <g class="card" style="animation-delay:.4s" transform="translate(456 0)">
+    <rect x="1" y="1" width="214" height="186" rx="14" fill="url(#g)" stroke="#30363d"/><rect x="1" y="1" width="214" height="4" rx="2" fill="#febc2e"/>
+    <text x="22" y="38" class="k" fill="#febc2e">03 / API</text>
+    <text x="22" y="88" font-size="30">🔌</text>
+    <text x="22" y="126" class="h">API Security</text>
+    <text x="22" y="150" class="s">Auth, access control</text><text x="22" y="168" class="s">and injection testing</text>
+  </g>
+  <g class="card" style="animation-delay:.55s" transform="translate(684 0)">
+    <rect x="1" y="1" width="214" height="186" rx="14" fill="url(#g)" stroke="#30363d"/><rect x="1" y="1" width="214" height="4" rx="2" fill="#ff7b72"/>
+    <text x="22" y="38" class="k" fill="#ff7b72">04 / DEFENSE</text>
+    <text x="22" y="88" font-size="30">🤖</text>
+    <text x="22" y="126" class="h">AI SIEM</text>
+    <text x="22" y="150" class="s">AI-assisted detection</text><text x="22" y="168" class="s">and monitoring</text>
+  </g>
+</svg>
