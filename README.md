@@ -12,8 +12,8 @@
 <br/>
 
 <p align="center">
-  I'm a junior cybersecurity engineer from Bangladesh, working in <b>penetration testing</b> and <b>VAPT</b><br/>
-  with a focus on <b>API security</b> and <b>AI-assisted monitoring with SIEM</b>.<br/>
+  I'm a junior cybersecurity engineer from Bangladesh, working in <b>penetration testing</b> and <b>VAPT</b>
+  with a focus on <b>API security</b> and <b>AI-assisted monitoring with SIEM</b>.
   I also built <a href="https://hamim-pt.github.io/cpent-lab/"><b>CPENT Lab</b></a>, a free study platform for CPENT and LPT (Master).
 </p>
 
